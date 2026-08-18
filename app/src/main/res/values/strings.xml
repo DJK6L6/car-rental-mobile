@@ -1,0 +1,201 @@
+<resources>
+    <string name="app_name">DriveWay</string>
+
+    <string name="cancel">Anuluj</string>
+    <string name="confirm">Zatwierdź</string>
+    <string name="save">Zapisz</string>
+    <string name="show_more">Pokaż więcej</string>
+    <string name="clear_content_description">Wyczyść</string>
+    <string name="back">Cofnij</string>
+    <string name="close">Zamknij</string>
+    <string name="add">Dodaj</string>
+
+    <string name="filters">Filtry</string>
+    <string name="fuel_type">Typ paliwa</string>
+    <string name="gearbox_type">Rodzaj skrzyni biegów</string>
+    <string name="rental_period">Okres wynajmu</string>
+    <string name="rental_price">Cena wynajmu</string>
+    <string name="search_content_description">Wyszukaj</string>
+    <string name="search_label">Wyszukaj samochód</string>
+    <string name="search_placeholder">Wprowadź nazwę lub model</string>
+    <string name="vehicle_type">Typ pojazdu</string>
+    <string name="range_days">%1$d dni</string>
+    <string name="range_price">%1$d PLN - %2$d PLN</string>
+    <string name="selection_made">Wybrano: %1$s</string>
+    <string name="selected_label">Wybrano: %1$s</string>
+    <string name="filtered_cars">Samochody marki %1$s</string>
+    <string name="search_results_title">Wyniki wyszukiwania</string>
+    <string name="search_query_text">Dla zapytania: &quot;%1$s&quot;</string>
+    <string name="no_results">Brak wyników.</string>
+    <string name="filtered_results">Wyniki filtrowania</string>
+
+    <string name="all_cars">Wszystkie samochody</string>
+    <string name="popular_models">Popularne modele</string>
+    <string name="all_brands">Wszystkie marki</string>
+    <string name="all_default">Wszystkie</string>
+    <string name="speed">Prędkość</string>
+    <string name="fuel">Paliwo</string>
+    <string name="seats">Miejsca</string>
+    <string name="price_per_day">%1$s zł / dzień</string>
+    <string name="vehicle_location_description">Lokalizacja pojazdu</string>
+    <string name="vehicle_pickup">Odbiór pojazdu</string>
+    <string name="show_on_map">Pokaż na mapie</string>
+    <string name="map">Mapa</string>
+    <string name="select_vehicle">Wybierz pojazd</string>
+    <string name="select_brand">Wybierz markę</string>
+    <string name="more_info">Więcej informacji</string>
+    <string name="year_label">Rok: %1$d</string>
+    <string name="class_label">Klasa: %1$s</string>
+    <string name="lock_vehicle">Zablokuj pojazd</string>
+    <string name="unlock_vehicle">Odblokuj pojazd</string>
+    <string name="end_rental">Zakończ wynajem</string>
+    <string name="rental_time">Czas wynajmu</string>
+    <string name="vehicle_engine">Silnik: %1$s %2$.1fL</string>
+    <string name="year">Rok produkcji</string>
+    <string name="seats_number">Liczba miejsc</string>
+    <string name="brand">Marka</string>
+    <string name="vehicle_already_reserved">Pojazd jest już zarezerwowany.</string>
+    <string name="select_date">Wybierz datę</string>
+    <string name="reservation_error_title">Błąd rezerwacji</string>
+    <string name="reservation_error_message">Spróbuj ponownie</string>
+    <string name="reservation_confirmation_error">Błąd potwierdzenia rezerwacji</string>
+    <string name="try_reserve_again">Spróbuj ponownie zarezerwować</string>
+    <string name="reservation_confirmed_title">Potwierdzono rezerwację</string>
+    <string name="reservation_confirmed_message">Dziękujemy za dokonanie rezerwacji.</string>
+    <string name="reserved_for_10_min_title">Zarezerwowano na 10 min</string>
+    <string name="reserved_for_10_min_message">Po tym czasie rezerwacja zniknie</string>
+    <string name="reservation_cancelled_title">Rezerwacja anulowana</string>
+    <string name="reservation_cancelled_message">Minął wyznaczony czas, spróbuj jeszcze raz zarezerwować.</string>
+    <string name="active_car_rental_message">Masz aktywny wynajem samochodu</string>
+    <string name="compite_title">Rezerwacja zakończona</string>
+    <string name="compite_message">Twoja rezerwacja została pomyślnie zakończona.</string>
+    <string name="vehicle_return">Zwrot pojazdu</string>
+    <string name="show_return_list">Pokaż listę zwrotów</string>
+    <string name="return_list">Lista</string>
+    <string name="return_locations">Miejsca zwrotów</string>
+    <string name="return_location_description">Lokalizacja miejsca zwrotu</string>
+
+    <string name="profile">Profil</string>
+    <string name="avatar_description">Avatar użytkownika</string>
+    <string name="change_password">Zmień hasło</string>
+    <string name="choose_language">Wybierz język</string>
+    <string name="choose_theme">Wybierz motyw</string>
+    <string name="edit_profile">Edytuj profil</string>
+    <string name="email_label">E-mail</string>
+    <string name="phone_number_label">Numer telefonu</string>
+    <string name="last_name_label">Nazwisko</string>
+    <string name="logout">Wyloguj się</string>
+    <string name="name_label">Imię</string>
+    <string name="new_password_label">Nowe hasło</string>
+    <string name="current_password">Aktualne hasło</string>
+    <string name="password_changed">Hasło zmienione</string>
+    <string name="profile_updated">Profil zaktualizowany</string>
+    <string name="repeat_new_password_label">Powtórz nowe hasło</string>
+    <string name="first_name_label">Imię</string>
+    <string name="phone_label">Numer telefonu</string>
+    <string name="date_of_birth_label">Data urodzenia</string>
+    <string name="street_label">Ulica, nr domu/mieszkania</string>
+    <string name="city_label">Miasto</string>
+    <string name="postal_code_label">Kod pocztowy</string>
+    <string name="province_label">Województwo</string>
+    <string name="driving_license_label">Numer prawa jazdy</string>
+    <string name="profile_info">Informacje o profilu</string>
+    <string name="basic_info">Podstawowe informacje</string>
+    <string name="contact_info">Dane kontaktowe</string>
+    <string name="my_address">Mój adres</string>
+    <string name="birth_date_label">Data urodzenia</string>
+    <string name="address_label">Adres</string>
+    <string name="my_data">Moje dane</string>
+
+    <string name="login_title">Logowanie</string>
+    <string name="password_label">Hasło</string>
+    <string name="current_password_label">Aktualne hasło</string>
+    <string name="login_button">Zaloguj się</string>
+    <string name="error_invalid_email_or_password">Nieprawidłowy e-mail lub hasło</string>
+    <string name="error_first_name_empty">Imię nie może być puste</string>
+    <string name="error_email_empty">Email nie może być pusty</string>
+    <string name="error_current_password_empty">Hasło nie może być puste</string>
+    <string name="error_incorrect_old_password">Nieprawidłowe stare hasło</string>
+    <string name="error_invalid_email">Nieprawidłowy adres e-mail</string>
+    <string name="error_last_name_empty">Nazwisko nie może być puste</string>
+    <string name="error_phone_empty">Numer telefonu nie może być pusty</string>
+    <string name="error_passwords_dont_match">Nowe hasła się nie zgadzają</string>
+    <string name="error_short_password">Nowe hasło musi mieć min. 10 znaków</string>
+    <string name="error_unknown">Wystąpił nieznany błąd</string>
+    <string name="logged_out">Wylogowano!</string>
+    <string name="registration_title">Rejestracja</string>
+    <string name="register_button">Zarejestruj się</string>
+    <string name="error_empty_fields">Wszystkie pola muszą być wypełnione!</string>
+    <string name="welcome_title">Witaj w aplikacji!</string>
+    <string name="welcome_message">Zaloguj się lub zarejestruj, aby rozpocząć korzystanie z aplikacji.</string>
+    <string name="registration_loading">Rejestracja...</string>
+    <string name="registration_failed">Rejestracja nie powiodła się</string>
+    <string name="login_loading">Logowanie...</string>
+    <string name="error_login_failed">Błąd logowania. Spróbuj ponownie.</string>
+    <string name="incorrect_password">Nieprawidłowe hasło</string>
+    <string name="passwords_do_not_match">Hasła się nie zgadzają</string>
+    <string name="no_logged_in_user">Brak zalogowanego użytkownika</string>
+    <string name="error_end_rental">Nie udało się zakończyć wypożyczenia. Spróbuj ponownie.</string>
+
+    <string name="notifications">Powiadomienia</string>
+    <string name="notification">Powiadomienia</string>
+    <string name="close_notification">Zamknij powiadomienie</string>
+    <string name="no_notifications">Brak powiadomień</string>
+    <string name="notifications_disabled">Powiadomienia są wyłączone</string>
+    <string name="notification_settings">Ustawienia powiadomień</string>
+    <string name="notification_settings_description">Aby zarządzać powiadomieniami, przejdź do ustawień aplikacji.</string>
+    <string name="open_settings_button">Przejdź do ustawień</string>
+    <string name="notification_toggle">Przełącz powiadomienia</string>
+    <string name="notification_permission_required">Zezwól na powiadomienia, aby otrzymywać informacje od aplikacji.</string>
+
+
+    <string name="payment_cards">Karty płatnicze</string>
+    <string name="add_credit_card">Dodaj kartę</string>
+    <string name="card_number">Numer karty</string>
+    <string name="card_type">Typ karty</string>
+    <string name="expiry_date">Data ważności</string>
+    <string name="cvv">CVV</string>
+    <string name="no_cards">Brak kart.</string>
+    <string name="my_cards_title">Moje karty</string>
+    <string name="no_cards_available">Brak dostępnych kart</string>
+    <string name="card_added_successfully">Karta została dodana</string>
+    <string name="card_add_failed">Nie udało się dodać karty. Sprawdź dane</string>
+    <string name="invalid_expiry_date">Nieprawidłowa data ważności</string>
+
+    <string name="location">Lokalizacja</string>
+    <string name="location_required_message">Lokalizacja jest wymagana do działania niektórych funkcji aplikacji</string>
+    <string name="location_unavailable_message">Nie można pobrać lokalizacji.</string>
+    <string name="no_map_app">Brak aplikacji Map</string>
+
+    <string name="settings">Ustawienia</string>
+    <string name="support">Pomoc i wsparcie</string>
+    <string name="change_language">Zmień język</string>
+    <string name="change_theme">Zmień motyw</string>
+    <string name="app_language">Język aplikacji</string>
+    <string name="app_theme">Motyw aplikacji</string>
+    <string name="dark_theme">Ciemny</string>
+    <string name="light_theme">Jasny</string>
+    <string name="system_theme">Systemowy</string>
+
+    <string name="home_page">Strona główna</string>
+    <string name="favorites">Ulubione</string>
+    <string name="about_app">O aplikacji</string>
+    <string name="services">Usługi</string>
+    <string name="network_error">Błąd sieci</string>
+    <string name="rental_history">Historia wynajmów</string>
+    <string name="no_transactions">Brak historii wynajmu</string>
+
+    <string name="filter_vehicle_type">Typ pojazdu</string>
+    <string-array name="filter_vehicle_type_options">
+        <item>Kompakt</item>
+        <item>Sedan</item>
+        <item>Sportowy</item>
+    </string-array>
+
+    <string name="filter_brand">Marka</string>
+    <string-array name="filter_brand_options">
+        <item>Toyota</item>
+        <item>Ford</item>
+        <item>BMW</item>
+    </string-array>
+</resources>
